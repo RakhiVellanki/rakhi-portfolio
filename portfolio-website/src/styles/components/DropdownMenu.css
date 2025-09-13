@@ -1,0 +1,38 @@
+.dropdown-menu {
+    position: fixed;
+    top: 0;
+    left: -250px; /* Hidden by default */
+    width: 250px;
+    height: 100%;
+    background-color: #333; /* Dark background */
+    color: white;
+    transition: left 0.3s ease; /* Smooth transition for opening */
+    z-index: 1000; /* Ensure it appears above other content */
+}
+
+.dropdown-menu.open {
+    left: 0; /* Show the menu */
+}
+
+.dropdown-menu ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.dropdown-menu li {
+    padding: 15px;
+    border-bottom: 1px solid #444; /* Divider between items */
+}
+
+.dropdown-menu li:hover {
+    background-color: #555; /* Highlight on hover */
+}
+
+.dropdown-menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.dropdown-menu a:hover {
+    text-decoration: underline; /* Underline on hover */
+}
